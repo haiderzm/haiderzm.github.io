@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://haiderzm.github.io/al-folio/sitemap.xml
+Sitemap: https://haiderzm.github.io/sitemap.xml

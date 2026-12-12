@@ -1,4 +1,5 @@
 ---
+published: false # hidden: delete this line to bring the page back
 layout: default
 permalink: /blog/
 title: blog

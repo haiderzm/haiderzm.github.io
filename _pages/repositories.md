@@ -1,4 +1,5 @@
 ---
+published: false # hidden: delete this line to bring the page back
 layout: page
 permalink: /repositories/
 title: repositories

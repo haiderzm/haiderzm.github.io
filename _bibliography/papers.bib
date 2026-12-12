@@ -1,115 +1,78 @@
 ---
 ---
 
-@string{aps = {American Physical Society,}}
-
-@book{einstein1920relativity,
-  title     = {Relativity: the Special and General Theory},
-  author    = {Einstein, Albert},
-  year      = {1920},
-  publisher = {Methuen & Co Ltd},
-  html      = {relativity.html}
+@article{zama2026sophy,
+  abbr              = {arXiv},
+  bibtex_show       = {true},
+  title             = {{SoPhy}: Physically Plausible Video Generation via Self-Distillation},
+  author            = {Zama, Md Haider and Romero, David and Khan, Salman and Laptev, Ivan and Pizzati, Fabio},
+  abstract          = {Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher through an exponential moving average of the student to benefit from improved physical plausibility. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.},
+  journal           = {arXiv preprint arXiv:2612.17344},
+  year              = {2026},
+  month             = {December},
+  arxiv             = {2612.17344},
+  pdf               = {https://arxiv.org/pdf/2612.17344},
+  website           = {https://haiderzm.github.io/sophy/},
+  google_scholar_id = {IjCSPb-OGe4C},
+  selected          = {true}
 }
 
-@book{einstein1956investigations,
-  bibtex_show = {true},
-  title       = {Investigations on the Theory of the Brownian Movement},
-  author      = {Einstein, Albert},
-  year        = {1956},
-  publisher   = {Courier Corporation},
-  preview     = {brownian-motion.gif}
+@article{melzi2024frcsynongoing,
+  abbr              = {Inf. Fusion},
+  bibtex_show       = {true},
+  title             = {{FRCSyn-onGoing}: Benchmarking and comprehensive evaluation of real and synthetic data to improve face recognition systems},
+  author            = {Melzi, Pietro and Tolosana, Ruben and Vera-Rodriguez, Ruben and Kim, Minchul and Rathgeb, Christian and Liu, Xiaoming and DeAndres-Tame, Ivan and Morales, Aythami and Fierrez, Julian and Ortega-Garcia, Javier and Zhao, Weisong and Zhu, Xiangyu and Yan, Zheyu and Zhang, Xiao-Yu and Wu, Jinlin and Lei, Zhen and Tripathi, Suvidha and Kothari, Mahak and Zama, Md Haider and Deb, Debayan and Biesseck, Bernardo and Vidal, Pedro and Granada, Roger and Fickel, Guilherme and Führ, Gustavo and Menotti, David and Unnervik, Alexander and George, Anjith and Ecabert, Christophe and Otroshi Shahreza, Hatef and Rahimi, Parsa and Marcel, Sébastien and Sarridis, Ioannis and Koutlis, Christos and Baltsou, Georgia and Papadopoulos, Symeon and Diou, Christos and Di Domenico, Nicolò and Borghi, Guido and Pellegrini, Lorenzo and Mas-Candela, Enrique and Sánchez-Pérez, Ángela and Atzori, Andrea and Boutros, Fadi and Damer, Naser and Fenu, Gianni and Marras, Mirko},
+  journal           = {Information Fusion},
+  volume            = {107},
+  pages             = {102322},
+  year              = {2024},
+  month             = {July},
+  doi               = {10.1016/j.inffus.2024.102322},
+  google_scholar_id = {9yKSN-GCB0IC}
 }
 
-@article{einstein1950meaning,
-  abbr        = {AJP},
-  bibtex_show = {true},
-  title       = {The meaning of relativity},
-  author      = {Einstein, Albert and Taub, AH},
-  journal     = {American Journal of Physics},
-  volume      = {18},
-  number      = {6},
-  pages       = {403--404},
-  year        = {1950},
-  publisher   = {American Association of Physics Teachers}
+@inproceedings{melzi2024frcsyn,
+  abbr              = {WACVW},
+  bibtex_show       = {true},
+  title             = {{FRCSyn} Challenge at {WACV} 2024: Face Recognition Challenge in the Era of Synthetic Data},
+  author            = {Melzi, Pietro and Tolosana, Ruben and Vera-Rodriguez, Ruben and Kim, Minchul and Rathgeb, Christian and Liu, Xiaoming and DeAndres-Tame, Ivan and Morales, Aythami and Fierrez, Julian and Ortega-Garcia, Javier and Zhao, Weisong and Zhu, Xiangyu and Yan, Zheyu and Zhang, Xiao-Yu and Wu, Jinlin and Lei, Zhen and Tripathi, Suvidha and Kothari, Mahak and Zama, Md Haider and Deb, Debayan and Biesseck, Bernardo and Vidal, Pedro and Granada, Roger and Fickel, Guilherme and Führ, Gustavo and Menotti, David and Unnervik, Alexander and George, Anjith and Ecabert, Christophe and Otroshi Shahreza, Hatef and Rahimi, Parsa and Marcel, Sébastien and Sarridis, Ioannis and Koutlis, Christos and Baltsou, Georgia and Papadopoulos, Symeon and Diou, Christos and Di Domenico, Nicolò and Borghi, Guido and Pellegrini, Lorenzo and Mas-Candela, Enrique and Sánchez-Pérez, Ángela and Atzori, Andrea and Fenu, Gianni and Boutros, Fadi and Marras, Mirko and Damer, Naser},
+  abstract          = {Despite the widespread adoption of face recognition technology around the world, and its remarkable performance on current benchmarks, there are still several challenges that must be covered in more detail. This paper offers an overview of the Face Recognition Challenge in the Era of Synthetic Data (FRCSyn) organized at WACV 2024. This is the first international challenge aiming to explore the use of synthetic data in face recognition to address existing limitations in the technology. Specifically, the FRCSyn Challenge targets concerns related to data privacy issues, demographic biases, generalization to unseen scenarios, and performance limitations in challenging scenarios, including significant age disparities between enrollment and testing, pose variations, and occlusions. The results achieved in the FRCSyn Challenge, together with the proposed benchmark, contribute significantly to the application of synthetic data to improve face recognition technology.},
+  booktitle         = {IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)},
+  pages             = {892--901},
+  year              = {2024},
+  month             = {January},
+  doi               = {10.1109/WACVW60836.2024.00100},
+  arxiv             = {2311.10476},
+  google_scholar_id = {d1gkVwhDpl0C},
+  selected          = {true}
 }
 
-@article{PhysRev.47.777,
-  abbr              = {PhysRev},
-  title             = {Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?},
-  author            = {Einstein*†, A. and Podolsky*, B. and Rosen*, N.},
-  abstract          = {In a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete.},
-  journal           = {Phys. Rev.},
-  location          = {New Jersey},
-  volume            = {47},
-  issue             = {10},
-  pages             = {777--780},
-  numpages          = {0},
-  year              = {1935},
-  month             = {May},
-  publisher         = aps,
-  doi               = {10.1103/PhysRev.47.777},
-  url               = {https://link.aps.org/doi/10.1103/PhysRev.47.777},
-  html              = {https://journals.aps.org/pr/abstract/10.1103/PhysRev.47.777},
-  pdf               = {example_pdf.pdf},
-  altmetric         = {248277},
-  dimensions        = {true},
-  google_scholar_id = {qyhmnyLat1gC},
-  video             = {https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ},
-  additional_info   = {. *More Information* can be [found here](https://github.com/alshedivat/al-folio/)},
-  annotation        = {* Example use of superscripts<br>† Albert Einstein},
-  selected          = {true},
-  inspirehep_id     = {3255}
+@article{zama2023ecg,
+  abbr              = {Sensors},
+  bibtex_show       = {true},
+  title             = {{ECG} Synthesis via Diffusion-Based State Space Augmented Transformer},
+  author            = {Zama, Md Haider and Schwenker, Friedhelm},
+  abstract          = {Cardiovascular diseases (CVDs) are a major global health concern, causing significant morbidity and mortality. AI’s integration with healthcare offers promising solutions, with data-driven techniques, including ECG analysis, emerging as powerful tools. However, privacy concerns pose a major barrier to distributing healthcare data for addressing data-driven CVD classification. To address confidentiality issues related to sensitive health data distribution, we propose leveraging artificially synthesized data generation. Our contribution introduces a novel diffusion-based model coupled with a State Space Augmented Transformer. This synthesizes conditional 12-lead electrocardiograms based on the 12 multilabeled heart rhythm classes of the PTB-XL dataset, with each lead depicting the heart’s electrical activity from different viewpoints. Recent advances establish diffusion models as groundbreaking generative tools, while the State Space Augmented Transformer captures long-term dependencies in time series data. The quality of generated samples was assessed using metrics like Dynamic Time Warping (DTW) and Maximum Mean Discrepancy (MMD). To evaluate authenticity, we assessed the similarity of performance of a pre-trained classifier on both generated and real ECG samples.},
+  journal           = {Sensors},
+  volume            = {23},
+  number            = {19},
+  pages             = {8328},
+  year              = {2023},
+  month             = {October},
+  doi               = {10.3390/s23198328},
+  google_scholar_id = {u5HHmVD_uO8C},
+  selected          = {true}
 }
 
-@article{einstein1905molekularkinetischen,
-  title     = {{\"U}ber die von der molekularkinetischen Theorie der W{\"a}rme geforderte Bewegung von in ruhenden Fl{\"u}ssigkeiten suspendierten Teilchen},
-  author    = {Einstein, A.},
-  journal   = {Annalen der physik},
-  volume    = {322},
-  number    = {8},
-  pages     = {549--560},
-  year      = {1905},
-  publisher = {Wiley Online Library}
-}
-
-@article{einstein1905movement,
-  abbr    = {Ann. Phys.},
-  title   = {Un the movement of small particles suspended in statiunary liquids required by the molecular-kinetic theory 0f heat},
-  author  = {Einstein, A.},
-  journal = {Ann. Phys.},
-  volume  = {17},
-  pages   = {549--560},
-  year    = {1905}
-}
-
-@article{einstein1905electrodynamics,
-  title  = {On the electrodynamics of moving bodies},
-  author = {Einstein, A.},
-  year   = {1905}
-}
-
-@article{einstein1905photoelectriceffect,
-  bibtex_show = {true},
-  abbr        = {Ann. Phys.},
-  title       = {{{\"U}ber einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt}},
-  author      = {Albert Einstein},
-  abstract    = {This is the abstract text.},
-  journal     = {Ann. Phys.},
-  volume      = {322},
-  number      = {6},
-  pages       = {132--148},
-  year        = {1905},
-  doi         = {10.1002/andp.19053220607},
-  award       = {Albert Einstein receveid the **Nobel Prize in Physics** 1921 *for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect*},
-  award_name  = {Nobel Prize}
-}
-
-@book{przibram1967letters,
-  bibtex_show = {true},
-  title       = {Letters on wave mechanics},
-  author      = {Einstein, Albert and Schrödinger, Erwin and Planck, Max and Lorentz, Hendrik Antoon and Przibram, Karl},
-  year        = {1967},
-  publisher   = {Vision},
-  preview     = {wave-mechanics.gif},
-  abbr        = {Vision}
+@inproceedings{mohammed2023mastergan,
+  abbr              = {IGARSS},
+  bibtex_show       = {true},
+  title             = {{Master GAN}: Multiple Attention is all you Need: A Multiple Attention Guided Super Resolution Network for {DEMs}},
+  author            = {Mohammed, Azhan and Kashif, Mohammad and Zama, Md Haider and Ansari, Mohammed Abbas and Ali, Saquib},
+  booktitle         = {IEEE International Geoscience and Remote Sensing Symposium (IGARSS)},
+  pages             = {5154--5157},
+  year              = {2023},
+  month             = {July},
+  doi               = {10.1109/IGARSS52108.2023.10283196},
+  google_scholar_id = {u-x6o8ySG0sC}
 }

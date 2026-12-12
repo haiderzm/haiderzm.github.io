@@ -20,5 +20,5 @@ overrides:
     gem_version: 1.0.15
     upstream_path: assets/js/theme.js
     upstream_sha256: a1a07af6a468a10fc06ff3cf71d30b1b38ae8dc81674e8448c978080bbb78b81
-    local_sha256: 4216eb8d8577368123a50e7202a3a0bc8eb33608edc19b461ac1eee3033a6c98
+    local_sha256: b2150bd443b6a1ba0347d6766f8b439632c6453485831a0675418f9862dc7d7a
     acknowledged_at: "2026-12-12"

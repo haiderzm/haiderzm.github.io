@@ -49,8 +49,8 @@ let applyTheme = () => {
 
   document.documentElement.setAttribute("data-theme", theme);
 
-  // Controls the toggle icon: show the sun or moon for the theme in use, never the "system" icon.
-  document.documentElement.setAttribute("data-theme-setting", theme);
+  // Controls the toggle icon: show the theme a click switches to (moon in light mode, sun in dark mode).
+  document.documentElement.setAttribute("data-theme-setting", theme == "dark" ? "light" : "dark");
 
   // Add class to tables.
   let tables = document.getElementsByTagName("table");

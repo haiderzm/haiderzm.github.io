@@ -2,7 +2,6 @@
 layout: about
 title: about
 permalink: /
-subtitle: MSc student in Computer Vision at <a href='https://mbzuai.ac.ae'>MBZUAI</a>, Abu Dhabi
 
 profile:
   align: right

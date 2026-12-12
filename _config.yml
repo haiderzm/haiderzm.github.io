@@ -191,9 +191,7 @@ collections:
   books:
     output: true
   news:
-    defaults:
-      layout: post
-    output: true
+    output: false # news items are short lines shown on the home and news pages, not separate pages
   projects:
     output: true
   teachings:

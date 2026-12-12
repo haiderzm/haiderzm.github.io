@@ -1,3 +1,4 @@
+# Dates are written as text ("Sep 2026 – Nov 2026", with an en dash) so the CV page shows months, not only years.
 cv:
   name: Md Haider Zama
   headline: MSc student in Computer Vision
@@ -14,26 +15,89 @@ cv:
       username: Zhz1F7UAAAAJ
 
   sections:
+    Research Interests:
+      - bullet: Physical World Modeling, Generative Models, Video Generation and Understanding, Representation Learning, Computer Vision
+
     Education:
-      - institution: Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)
+      - institution: Mohamed bin Zayed University of Artificial Intelligence
         location: Abu Dhabi, UAE
         area: Computer Vision
-        studyType: MSc
+        studyType: Master of Science
         degree: MSc
+        date: "Aug 2025 – May 2027"
         highlights:
-          - "Supervised by Prof. Salman Khan, Dr. Fabio Pizzati and Prof. Ivan Laptev."
+          - "Expected graduation: May 2027"
+          - "GPA: 3.77/4.00"
 
-    Interests:
-      - name: Generative AI
-        keywords: "Video generation, Physically plausible video, World models, Diffusion models"
+      - institution: Jamia Millia Islamia
+        location: New Delhi, India
+        area: Computer Engineering
+        studyType: Bachelor of Technology
+        degree: BTech
+        date: "Nov 2020 – Jun 2024"
+        highlights:
+          - "GPA: 9.49/10.00"
 
-    Awards:
-      - title: 2nd place, FRCSyn Challenge
-        authors:
-          - "WACV 2024"
-        date: 2024-01
-        awarder: WACV 2024
-        summary: Member of the team placed 2nd in the challenge on face recognition with synthetic data.
+    Experience:
+      - company: Mohamed bin Zayed University of Artificial Intelligence
+        position: MSc Thesis (ongoing), supervised by Prof. Salman Khan
+        location: Abu Dhabi, UAE
+        date: "Sep 2026 – Present"
+        highlights:
+          - "**How Well Do World Models Predict the Outcomes of Robot Actions?** Evaluating how reliably learned world models predict robot-object interaction outcomes, particularly under action distribution shifts, and investigating factors affecting prediction reliability."
+
+      - company: Mohamed bin Zayed University of Artificial Intelligence
+        position: Research Collaboration with Dr. Fabio Pizzati and Prof. Ivan Laptev
+        location: Abu Dhabi, UAE
+        date: "Sep 2026 – Nov 2026"
+        highlights:
+          - "Developed **SoPhy**, a self-distillation framework for improving physical plausibility in video diffusion models, transferring physical knowledge from a keyframe-conditioned teacher to a student model; outperforms **VideoREPA** (V-JEPA 2) on **PhyCo (37.84 vs. 34.19)** and **Physics-IQ (36.77 vs. 34.41)**."
+          - "Explored **pairwise similarity relationships between spatiotemporal tokens** in intermediate representations to transfer scene dynamics knowledge from teacher to student."
+
+      - company: Mohamed bin Zayed University of Artificial Intelligence
+        position: Graduate Research Assistant, supervised by Dr. Fabio Pizzati
+        location: Abu Dhabi, UAE
+        date: "Jun 2026 – Jul 2026"
+        highlights:
+          - "Investigated **physical consistency in video diffusion models**, focusing on first- and last-frame-conditioned video generation and inference-time conditioning strategies."
+          - "Explored **V-JEPA-based anchor-frame selection** to identify physically informative intermediate frames for controllable video generation."
+          - "Analyzed **denoising dynamics and latent representations** in video diffusion models to investigate their potential for self-evaluation during generation, without relying on external reward models."
+
+      - company: Tech5 India Pvt. Ltd.
+        position: AI Engineer
+        location: Gurugram, India
+        date: "Apr 2025 – Jun 2025"
+        highlights:
+          - "Developed **C++ SDKs** for real-time face and iris recognition using **NCNN** and **OpenVINO**, optimizing inference pipelines for **edge deployment**."
+          - "Integrated **facial attribute models** for mask detection, sunglasses detection, and eye-closure detection into recognition pipelines to improve **robustness**."
+          - "Designed **probabilistic iris recognition models** using a **student–teacher framework** with **Mutual Likelihood Score**, reducing feature dimensionality from **512 to 124** while preserving recognition performance."
+
+      - company: Lenscorp AI Pvt. Ltd.
+        position: AI Research Engineer
+        location: Gurugram, India
+        date: "May 2024 – Mar 2025"
+        highlights:
+          - "Developed **diffusion-based iris generation models** by adapting **PixArt-α**, **Stable Diffusion**, and **latent diffusion frameworks**."
+          - "Explored **cross-attention** and **ControlNet conditioning** for controllable iris synthesis."
+          - "Designed **iris recognition models** using **hybrid convolution-attention architectures** and a **student–teacher framework** to improve representation quality."
+          - "Developed **video understanding models** using **VideoMAE** and **I3D** for **action recognition**, and explored **Video-QA** and **Person Re-ID** for spatio-temporal reasoning."
+
+      - company: Lenscorp AI Pvt. Ltd.
+        position: AI Research Intern
+        location: Gurugram, India
+        date: "Oct 2023 – May 2024"
+        highlights:
+          - "Developed **diffusion-based fingerprint generation models** using **latent diffusion frameworks**."
+          - "Built **fingerprint processing pipelines** optimized with **OpenVINO** and **TorchScript**, and integrated them into **C++ systems**."
+          - "Fine-tuned **YOLOv8** for **safety-critical object detection**, including **abandoned object detection** and **vehicle attribute classification**."
+
+      - company: Ulm University
+        position: DAAD-WISE Research Intern
+        location: Ulm, Germany
+        date: "Jun 2023 – Jul 2023"
+        highlights:
+          - "Conducted research at the **Institute for Neural Information Processing** under **Prof. Dr. Friedhelm Schwenker**."
+          - "Developed **DSAT-ECG**, a **diffusion-based ECG synthesis model** using a **State Space Augmented Transformer**, achieving lower **DTW (7.174)** and **MMD (4.603)** scores than SSSD-ECG."
 
     Publications:
       - title: "SoPhy: Physically Plausible Video Generation via Self-Distillation"
@@ -93,3 +157,38 @@ cv:
         date: 2023-07
         releaseDate: 2023-07
         url: https://doi.org/10.1109/IGARSS52108.2023.10283196
+
+    Projects:
+      - name: Super-Resolution of Digital Elevation Models
+        url: https://github.com/haiderzm/SuperResolution-DEMs
+        summary: "Developed an adversarial **U-Net**-based residual network with **ERAM** for high-resolution DEM reconstruction. *PyTorch, Rasterio, OpenCV.*"
+
+      - name: Robust Face Recognition System
+        url: https://github.com/haiderzm/HackJMI2-CheemsGamg
+        summary: "Built a **spoof-resistant face recognition system** using **MTCNN**, **VGGFace**, and Siamese **Inception-ResNet** for identity verification. *TensorFlow, PyTorch, OpenCV.*"
+
+      - name: Gastro-Intestine Segmentation
+        url: https://github.com/haiderzm/Gastro-Intestine-Segmentation
+        summary: "Implemented **MRI segmentation** using **UNet++** with an **EfficientNet-B7** backbone for medical image analysis. *PyTorch, TensorFlow.*"
+
+      - name: Sketch-to-Face Translation
+        url: https://github.com/haiderzm/SketchToFace
+        summary: "Implemented a **Pix2Pix GAN** for conditional image generation from sketches. *PyTorch.*"
+
+    Technical Skills:
+      - label: Programming Languages
+        details: Python, C++
+      - label: Deep Learning Frameworks
+        details: PyTorch, TensorFlow
+      - label: Methods and Architectures
+        details: Diffusion Models, Vision Transformers, GANs, Knowledge Distillation
+      - label: Computer Vision
+        details: Video Generation, Image Synthesis, Object Detection, Image Segmentation, Face Recognition
+      - label: Tools and Libraries
+        details: OpenCV, OpenVINO, NCNN, TorchScript, Git, Linux
+
+    Awards and Accomplishments:
+      - bullet: "Awarded a **fully funded UAE Government scholarship** to pursue an **M.Sc. in Computer Vision** at **MBZUAI**."
+      - bullet: "Recipient of the **Deutscher Akademischer Austauschdienst (DAAD) WISE Scholarship** for a fully funded research internship at **Ulm University**, Germany (2023)."
+      - bullet: "Secured **2nd place** in the **FRCSyn Challenge at WACV 2024** as part of the **LENS team**."
+      - bullet: "National-level finalist, **Smart India Hackathon 2022 & 2023**; runner-up, **Hack-JMI Hackathon** (2022)."

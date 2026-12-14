@@ -7,7 +7,7 @@ first_name: Md Haider
 middle_name: 
 last_name: Zama
 contact_note: >
-  Best reached by email. I'm also on LinkedIn.
+  Best reached by email at <a href="mailto:md.zama@mbzuai.ac.ae">md.zama@mbzuai.ac.ae</a> or <a href="mailto:haider1272002@gmail.com">haider1272002@gmail.com</a>. I'm also on LinkedIn.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   MSc student in Computer Vision at MBZUAI, working on physically plausible video generation.
 footer_text: >

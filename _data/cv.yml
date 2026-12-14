@@ -107,11 +107,24 @@ cv:
           - Salman Khan
           - Ivan Laptev
           - Fabio Pizzati
-        publisher: arXiv preprint arXiv:2612.17344
-        journal: arXiv preprint arXiv:2612.17344
+        publisher: arXiv preprint arXiv:2612.17344 (Under Review)
+        journal: arXiv preprint arXiv:2612.17344 (Under Review)
         date: 2026-12-10
         releaseDate: 2026-12-10
         url: https://arxiv.org/abs/2612.17344
+
+      - title: "Open-World Image Restoration When the Imaging Process Changes"
+        authors:
+          - Bin Ren
+          - Md Haider Zama
+          - Omar Fetouh
+          - Salman Khan
+          - Amir Zamir
+        publisher: Under Review
+        journal: Under Review
+        date: 2026-12-13
+        releaseDate: 2026-12-13
+        url: https://drive.google.com/file/d/1SSkpdukom3mPZATbvea6j9KIqgOQRCPN/view
 
       - title: "FRCSyn-onGoing: Benchmarking and comprehensive evaluation of real and synthetic data to improve face recognition systems"
         authors:

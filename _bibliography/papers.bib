@@ -9,12 +9,27 @@
   author            = {Zama, Md Haider and Romero, David and Khan, Salman and Laptev, Ivan and Pizzati, Fabio},
   abstract          = {Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher through an exponential moving average of the student to benefit from improved physical plausibility. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.},
   journal           = {arXiv preprint arXiv:2612.17344},
+  note              = {Under Review},
   year              = {2026},
   month             = {December},
   arxiv             = {2612.17344},
   pdf               = {https://arxiv.org/pdf/2612.17344},
   website           = {https://haiderzm.github.io/sophy/},
   google_scholar_id = {IjCSPb-OGe4C},
+  selected          = {true}
+}
+
+@unpublished{ren2026openworld,
+  preview           = {owir.jpg},
+  abbr              = {Preprint},
+  bibtex_show       = {true},
+  title             = {Open-World Image Restoration When the Imaging Process Changes},
+  author            = {Ren, Bin and Zama, Md Haider and Fetouh, Omar and Khan, Salman and Zamir, Amir},
+  abstract          = {Learned restorers now serve microscopes, satellites and medical scanners, where outputs are measured, not only viewed. A new instrument brings new content and, often, a new imaging process; evaluations changing both at once cannot attribute a failure. OWIR-Bench separates the two in five domains: each imaging change is paired with a content control, the restorer's training noise on the same images, with at most sixteen calibration pairs and scores on pixels, measurements and downstream analyses. The image prior transfers to a new instrument; the model of the imaging process does not. Restorers trained on photographs gain 10–12 dB on unseen micrographs, satellite and medical images under their training noise, yet leave 73–98% of them below the input once the process changes, even to another noise; on average, none of 29 released checkpoints, dedicated denoisers included, improves on its input, whereas restorers told the process remove the same noise. What is missing is process information, and its source matters more than its amount: sixteen pairs from the instrument recover most of what 160 give, while pairs from another microscope or of the new content alone recover little or nothing. Recovering pixels does not recover measurements: image editors alter the evidence behind clean-looking outputs, and after calibration the measurement error grows by over a point for one in five micrographs whose PSNR improves, against one in thirty for a linear smoother. This points to restorers that keep their prior, take the process from the instrument and are judged on measurements, which OWIR-Bench can test.},
+  note              = {Under Review},
+  year              = {2026},
+  month             = {December},
+  pdf               = {https://drive.google.com/file/d/1SSkpdukom3mPZATbvea6j9KIqgOQRCPN/view},
   selected          = {true}
 }
 
